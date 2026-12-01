@@ -1,0 +1,21 @@
+{
+  "release": "20261129-b9f0dac",
+  "source_commit": "b9f0dac",
+  "resources": [
+    {
+      "path": "Build/18b507361050a785b0654f56df9047c4.data.br",
+      "size": 65657490,
+      "sha256": "f6135111df2998e9010a95045e65c7ad4f79d06919bd1a130e11f8535ec647e5"
+    },
+    {
+      "path": "Build/18b507361050a785b0654f56df9047c4.data.packed",
+      "size": 73280325,
+      "sha256": "a1a6e82341a0edaf96eec0f37b441e63cfabd502f0e75731f88def6230f9f43a"
+    },
+    {
+      "path": "Build/f8fd3acff9991db79c36256ae3c1412a.wasm.br",
+      "size": 9197029,
+      "sha256": "b058c150e610102ea446e5e6cdd7e2be4099580af0d7bb579b896bb2decaafac"
+    }
+  ]
+}
